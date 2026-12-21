@@ -1,0 +1,20 @@
+{
+  "version": "1.2.51",
+  "rc": 1,
+  "branch": "rc/1.2.51-rc.1",
+  "baseMaster": "183b5807d6088b1d7d901014dd4d8bc43dbedc7a",
+  "baseTag": "v1.2.50",
+  "tasks": [
+    9
+  ],
+  "taskRepository": "ControleOnline/ui-report",
+  "frozen": true,
+  "repositories": {
+    "ControleOnline/ui-report": "8dff59e6ba947dde0ca9e124189cf61cc5d2a9d6"
+  },
+  "sources": {
+    "task-9": "8dff59e6ba947dde0ca9e124189cf61cc5d2a9d6",
+    "dev": "e0bf2fbce4d6ab52d72dbca984868abaaee55d69",
+    "staging": "ed7261e5b3948b05f86c12e92d1594ecbb58ff56"
+  }
+}
