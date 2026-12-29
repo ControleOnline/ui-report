@@ -1,0 +1,20 @@
+name: Model tests
+
+on:
+  pull_request:
+  push:
+    branches: [master, dev, staging]
+
+permissions:
+  contents: read
+
+jobs:
+  node-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      # Pure model modules only (CommonJS, no bundler or dependencies needed).
+      - run: node --test src/react/components/dashboardBoard/__tests__/dashboardBoardModel.test.js
