@@ -1,6 +1,6 @@
 {
   "name": "@controleonline/ui-report",
-  "version": "1.2.50",
+  "version": "1.2.52",
   "author": "Controle Online",
   "description": "ControleOnline Report React UI Component",
   "license": "MIT",
@@ -14,7 +14,8 @@
     "dev:electron": "cd dev && yarn 'dev:electron' && cd ..",
     "build": "node build/index.js",
     "build:js": "node build/script.javascript.js",
-    "build:css": "node build/script.css.js"
+    "build:css": "node build/script.css.js",
+    "test": "node --test src/react/components/dashboardBoard/__tests__/dashboardBoardModel.test.js"
   },
   "repository": {
     "type": "git",
